@@ -7,4 +7,4 @@
 Reads the batch from `/input/<id>.in`, writes solved grids to
 `/output/<id>.out`. Local check: `python3 main.py < sample.in`
 
-Bounty: https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989
+Entry for the [make.fun bounty](https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989).
